@@ -101,7 +101,9 @@ nav:
     - 路线图: governance/v3/ROADMAP.md
     - 风险登记: governance/v3/RISK_REGISTER.md
   - 私库词条库:
+    - Knowledge Explorer: generated/knowledge-explorer.md
     - 词条总览: generated/uwise-encyclopedia.md
+    - 内容质量仪表盘: generated/uwise-quality.md
     - 未解析双链报告: generated/uwise-broken-links.md
     - 审核结论: generated/uwise-review-summary.md
   - 核心身份:
