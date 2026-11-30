@@ -100,6 +100,7 @@ nav:
     - 数据模型: governance/v3/DATA_MODEL.md
     - 路线图: governance/v3/ROADMAP.md
     - 风险登记: governance/v3/RISK_REGISTER.md
+    - 修改点总结: governance/v3/CHANGE_SUMMARY.md
   - 私库词条库:
     - Knowledge Explorer: generated/knowledge-explorer.md
     - 词条总览: generated/uwise-encyclopedia.md
