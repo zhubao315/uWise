@@ -105,6 +105,7 @@ nav:
     - 词条总览: generated/uwise-encyclopedia.md
     - 内容质量仪表盘: generated/uwise-quality.md
     - 未解析双链报告: generated/uwise-broken-links.md
+    - 双链修复报告: generated/uwise-link-fixes.md
     - 审核结论: generated/uwise-review-summary.md
   - 核心身份:
     - 架构师: core-identity/architect.md

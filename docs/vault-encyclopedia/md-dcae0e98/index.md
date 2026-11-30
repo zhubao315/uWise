@@ -44,7 +44,7 @@ description: "心理表征（Mental Representation）是安德斯·艾利克森�
 ## 📚 参考资料
 
 - 来源：`B3-认知成长-刻意练习_MSH_v3`
-- 原始书籍：<span class="uw-unresolved" data-target="《刻意练习》-安德斯·艾利克森" title="未解析的双链目标：《刻意练习》-安德斯·艾利克森">《刻意练习》-安德斯·艾利克森</span>
+- 原始书籍：[《刻意练习》-安德斯·艾利克森](../md-f0df2098/)
 
 ## 💡 个人理解
 
@@ -81,7 +81,7 @@ description: "心理表征（Mental Representation）是安德斯·艾利克森�
 - 来源：个人知识库（每周同步，未逐条事实核验）
 - 来源标识：`e-dcae0e98ac1c`（稳定 ID，不暴露私库路径）
 - 状态：active · 分类：06-Cognitive-Psychology
-- 未解析双链：3 条（已保留目标标记）
+- 未解析双链：2 条（已保留目标标记）
 - 本页由每周同步自动生成；内容来自个人笔记，未经逐条事实核验。
 
 </details>

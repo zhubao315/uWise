@@ -29,7 +29,7 @@ description: "-   要点 1："
 
 - <span class="uw-unresolved" data-target="《动手学深度学习》-阿斯顿·张" title="未解析的双链目标：《动手学深度学习》-阿斯顿·张">《动手学深度学习》-阿斯顿·张</span>
 - <span class="uw-unresolved" data-target="《AI产品经理手册》-待定" title="未解析的双链目标：《AI产品经理手册》-待定">《AI产品经理手册》-待定</span>
-- <span class="uw-unresolved" data-target="《机器学习》-周志华" title="未解析的双链目标：《机器学习》-周志华">《机器学习》-周志华</span>
+- [《机器学习》-周志华](../md-937b75e3/)
 - <span class="uw-unresolved" data-target="《深度学习》-伊恩·古德费洛" title="未解析的双链目标：《深度学习》-伊恩·古德费洛">《深度学习》-伊恩·古德费洛</span>
 - <span class="uw-unresolved" data-target="《统计学习方法》-李航" title="未解析的双链目标：《统计学习方法》-李航">《统计学习方法》-李航</span>
 - <span class="uw-unresolved" data-target="《AI 3.0》-梅拉妮·米歇尔" title="未解析的双链目标：《AI 3.0》-梅拉妮·米歇尔">《AI 3.0》-梅拉妮·米歇尔</span>
@@ -88,7 +88,7 @@ description: "-   要点 1："
 - 来源：个人知识库（每周同步，未逐条事实核验）
 - 来源标识：`e-937b75e361cf`（稳定 ID，不暴露私库路径）
 - 状态：active · 分类：02-AI-Architecture
-- 未解析双链：8 条（已保留目标标记）
+- 未解析双链：7 条（已保留目标标记）
 - 本页由每周同步自动生成；内容来自个人笔记，未经逐条事实核验。
 
 </details>

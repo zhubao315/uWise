@@ -38,7 +38,7 @@ description: "\"致虚极，守静笃。\" ——《道德经》第16章"
 - <span class="uw-unresolved" data-target="坐忘" title="未解析的双链目标：坐忘">坐忘</span>
 - <span class="uw-unresolved" data-target="正念冥想" title="未解析的双链目标：正念冥想">正念冥想</span>
 - [听息法——高级冥想技术](../md-7563745b/)
-- <span class="uw-unresolved" data-target="《道德经》-老子" title="未解析的双链目标：《道德经》-老子">《道德经》-老子</span>
+- [《道德经》-老子](../md-211a8f7d/)
 
 ## 💡 个人理解
 
@@ -74,7 +74,7 @@ description: "\"致虚极，守静笃。\" ——《道德经》第16章"
 - 来源：个人知识库（每周同步，未逐条事实核验）
 - 来源标识：`e-c4640f8f653f`（稳定 ID，不暴露私库路径）
 - 状态：active · 分类：07-Biology-Health
-- 未解析双链：3 条（已保留目标标记）
+- 未解析双链：2 条（已保留目标标记）
 - 本页由每周同步自动生成；内容来自个人笔记，未经逐条事实核验。
 
 </details>

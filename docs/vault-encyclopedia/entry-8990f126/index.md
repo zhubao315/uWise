@@ -36,7 +36,7 @@ description: "行动公式：与其信任自己的品格，不如设计不让自
 ## 🔗 关联知识
 
 - [平庸之恶](../md-9c97c17c/)
-- <span class="uw-unresolved" data-target="《影响力》-Robert Cialdini" title="未解析的双链目标：《影响力》-Robert Cialdini">《影响力》-Robert Cialdini</span>
+- [《影响力》-Robert Cialdini](../md-e3e3bdef/)
 
 ## 💡 个人理解
 
@@ -72,7 +72,7 @@ description: "行动公式：与其信任自己的品格，不如设计不让自
 - 来源：个人知识库（每周同步，未逐条事实核验）
 - 来源标识：`e-8990f126bfc7`（稳定 ID，不暴露私库路径）
 - 状态：active · 分类：06-Cognitive-Psychology
-- 未解析双链：1 条（已保留目标标记）
+- 未解析双链：0 条（已保留目标标记）
 - 本页由每周同步自动生成；内容来自个人笔记，未经逐条事实核验。
 
 </details>

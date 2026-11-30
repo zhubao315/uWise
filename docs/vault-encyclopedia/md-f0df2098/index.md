@@ -33,7 +33,7 @@ description: "刻意练习（Deliberate Practice）是安德斯·艾利克森提
 
 ## 🔗 关联知识
 
-- <span class="uw-unresolved" data-target="《刻意练习》-安德斯·艾利克森" title="未解析的双链目标：《刻意练习》-安德斯·艾利克森">《刻意练习》-安德斯·艾利克森</span>
+- [《刻意练习》-安德斯·艾利克森](../md-f0df2098/)
 - <span class="uw-unresolved" data-target="《自控力》-凯利·麦格尼格尔" title="未解析的双链目标：《自控力》-凯利·麦格尼格尔">《自控力》-凯利·麦格尼格尔</span>
 - <span class="uw-unresolved" data-target="《原子习惯》-詹姆斯·克利尔" title="未解析的双链目标：《原子习惯》-詹姆斯·克利尔">《原子习惯》-詹姆斯·克利尔</span>
 - <span class="uw-unresolved" data-target="《习惯的力量》-查尔斯·杜希格" title="未解析的双链目标：《习惯的力量》-查尔斯·杜希格">《习惯的力量》-查尔斯·杜希格</span>
@@ -97,7 +97,7 @@ description: "刻意练习（Deliberate Practice）是安德斯·艾利克森提
 - 来源：个人知识库（每周同步，未逐条事实核验）
 - 来源标识：`e-f0df20988801`（稳定 ID，不暴露私库路径）
 - 状态：active · 分类：06-Cognitive-Psychology
-- 未解析双链：5 条（已保留目标标记）
+- 未解析双链：4 条（已保留目标标记）
 - 本页由每周同步自动生成；内容来自个人笔记，未经逐条事实核验。
 
 </details>

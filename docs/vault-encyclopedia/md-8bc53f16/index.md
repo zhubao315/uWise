@@ -20,7 +20,7 @@ description: "\"魏晋风度\"指魏晋时期（220-420年）士人阶层的独�
 - 魏晋风度对后世文人影响深远（李白、苏轼、袁宏道等）
 - 魏晋风度与道家思想有密切关联
 - <span class="uw-unresolved" data-target="《庄子》-庄周" title="未解析的双链目标：《庄子》-庄周">《庄子》-庄周</span> — 逍遥游的精神自由
-- <span class="uw-unresolved" data-target="《道德经》-老子" title="未解析的双链目标：《道德经》-老子">《道德经》-老子</span> — 道法自然
+- [《道德经》-老子](../md-211a8f7d/) — 道法自然
 
 ## 📖 详细说明
 
@@ -38,7 +38,7 @@ description: "\"魏晋风度\"指魏晋时期（220-420年）士人阶层的独�
 
 - <span class="uw-unresolved" data-target="《世说新语》-佚名" title="未解析的双链目标：《世说新语》-佚名">《世说新语》-佚名</span>
 - <span class="uw-unresolved" data-target="《庄子》-庄周" title="未解析的双链目标：《庄子》-庄周">《庄子》-庄周</span>
-- <span class="uw-unresolved" data-target="《道德经》-老子" title="未解析的双链目标：《道德经》-老子">《道德经》-老子</span>
+- [《道德经》-老子](../md-211a8f7d/)
 - <span class="uw-unresolved" data-target="《中国哲学简史》-冯友兰" title="未解析的双链目标：《中国哲学简史》-冯友兰">《中国哲学简史》-冯友兰</span>
 - 《唐诗三百首》
 - <span class="uw-unresolved" data-target="《楚辞》-屈原" title="未解析的双链目标：《楚辞》-屈原">《楚辞》-屈原</span>
@@ -73,7 +73,7 @@ description: "\"魏晋风度\"指魏晋时期（220-420年）士人阶层的独�
 - 来源：个人知识库（每周同步，未逐条事实核验）
 - 来源标识：`e-8bc53f16bf68`（稳定 ID，不暴露私库路径）
 - 状态：active · 分类：06-Cognitive-Psychology
-- 未解析双链：7 条（已保留目标标记）
+- 未解析双链：5 条（已保留目标标记）
 - 本页由每周同步自动生成；内容来自个人笔记，未经逐条事实核验。
 
 </details>

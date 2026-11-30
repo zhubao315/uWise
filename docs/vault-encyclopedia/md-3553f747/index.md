@@ -39,11 +39,11 @@ description: "\"法术势\"是韩非子法家思想的三大支柱："
 
 ## 🔗 关联知识
 
-- <span class="uw-unresolved" data-target="《韩非子》-韩非" title="未解析的双链目标：《韩非子》-韩非">《韩非子》-韩非</span>
+- [《韩非子》-韩非](../md-9e16dbcd/)
 - <span class="uw-unresolved" data-target="《中国哲学简史》-冯友兰" title="未解析的双链目标：《中国哲学简史》-冯友兰">《中国哲学简史》-冯友兰</span>
 - <span class="uw-unresolved" data-target="《荀子》-荀子" title="未解析的双链目标：《荀子》-荀子">《荀子》-荀子</span>
 - <span class="uw-unresolved" data-target="《论语》-孔子" title="未解析的双链目标：《论语》-孔子">《论语》-孔子</span>
-- <span class="uw-unresolved" data-target="《道德经》-老子" title="未解析的双链目标：《道德经》-老子">《道德经》-老子</span>
+- [《道德经》-老子](../md-211a8f7d/)
 - [无为而治](../md-992b5a9a/)
 
 ## 💡 个人理解
@@ -80,7 +80,7 @@ description: "\"法术势\"是韩非子法家思想的三大支柱："
 - 来源：个人知识库（每周同步，未逐条事实核验）
 - 来源标识：`e-3553f747bacc`（稳定 ID，不暴露私库路径）
 - 状态：active · 分类：06-Cognitive-Psychology
-- 未解析双链：5 条（已保留目标标记）
+- 未解析双链：3 条（已保留目标标记）
 - 本页由每周同步自动生成；内容来自个人笔记，未经逐条事实核验。
 
 </details>

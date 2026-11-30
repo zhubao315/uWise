@@ -43,7 +43,7 @@ description: "致富与守富（Getting Wealthy vs. Staying Wealthy）是摩根�
 ## 📚 参考资料
 
 - 来源：`B6-投资理财-金钱心理学_MSH_v3`
-- 原始书籍：<span class="uw-unresolved" data-target="《金钱心理学》-摩根·豪泽尔" title="未解析的双链目标：《金钱心理学》-摩根·豪泽尔">《金钱心理学》-摩根·豪泽尔</span>
+- 原始书籍：[《金钱心理学》-摩根·豪泽尔](../md-7713aa4a/)
 
 ## 💡 个人理解
 
@@ -80,7 +80,7 @@ description: "致富与守富（Getting Wealthy vs. Staying Wealthy）是摩根�
 - 来源：个人知识库（每周同步，未逐条事实核验）
 - 来源标识：`e-e49d8385daa4`（稳定 ID，不暴露私库路径）
 - 状态：active · 分类：01-Finance-Investment
-- 未解析双链：3 条（已保留目标标记）
+- 未解析双链：2 条（已保留目标标记）
 - 本页由每周同步自动生成；内容来自个人笔记，未经逐条事实核验。
 
 </details>

@@ -183,6 +183,15 @@ def redact(text: str) -> str:
     return cleaned
 
 
+def normalize_link_target(value: str) -> str:
+    """Normalize a wikilink target: strip book-author suffixes and brackets."""
+    text = str(value).strip()
+    m = re.match(r"^《(.+?)》[-—–]\s*.+$", text)
+    if m:
+        text = m.group(1)
+    return text.strip("《》 ").strip()
+
+
 def main() -> None:  # noqa: C901
     """Convert the downloaded vault into publishable MkDocs pages."""
     if not SRC.exists():
@@ -221,7 +230,27 @@ def main() -> None:  # noqa: C901
         for name in [e["title"], *e["aliases"], Path(e["rel"]).stem]:
             targets.setdefault(str(name).strip(), e["slug"])
 
+    alias_targets: dict[str, str] = {}
+    alias_counts: dict[str, int] = {}
+    for e in entries:
+        for name in e["aliases"]:
+            key = str(name).strip()
+            if key:
+                alias_counts[key] = alias_counts.get(key, 0) + 1
+                alias_targets[key] = e["slug"]
+    alias_targets = {k: v for k, v in alias_targets.items() if alias_counts[k] == 1}
+
+    title_targets: dict[str, str] = {}
+    title_counts: dict[str, int] = {}
+    for e in entries:
+        key = normalize_link_target(e["title"])
+        title_counts[key] = title_counts.get(key, 0) + 1
+        title_targets[key] = e["slug"]
+    title_targets = {k: v for k, v in title_targets.items() if title_counts[k] == 1}
+
     wl = re.compile(r"\[\[([^\]|]+?)(?:\|([^\]]+))?\]\]")
+
+    link_fixes: dict[str, tuple[str, str]] = {}
 
     def convert(body: str) -> tuple[str, list[str]]:
         """Rewrite Obsidian wikilinks into relative MkDocs links."""
@@ -232,6 +261,15 @@ def main() -> None:  # noqa: C901
             target = str(m.group(1)).strip()
             label = str(m.group(2) or target)
             slug = targets.get(target)
+            method = "direct"
+            if slug is None and target in alias_targets:
+                slug = alias_targets[target]
+                method = "alias"
+            if slug is None and normalize_link_target(target) in title_targets:
+                slug = title_targets[normalize_link_target(target)]
+                method = "title"
+            if slug and method != "direct":
+                link_fixes[target] = (slug, method)
             if slug is None:
                 broken.append(target)
                 escaped = (
@@ -327,6 +365,24 @@ def main() -> None:  # noqa: C901
         + "\n"
     )
     (PAGES_DIR / "uwise-broken-links.md").write_text(broken_md, encoding="utf8")
+
+    fixed_lines = (
+        "\n".join(
+            f"| `{esc(name)}` | [{slug}](/uWise/vault-encyclopedia/{slug}/) | {method} |"
+            for name, (slug, method) in sorted(link_fixes.items())
+        )
+        or "| _本次无可自动修复项_ | — | — |"
+    )
+    fixes_md = (
+        "---\ntitle: uWise 双链修复报告\n"
+        "description: 基于别名精确匹配与书名归一匹配的高置信度修复 · 自动生成\n---\n\n"
+        "# 双链修复报告\n\n"
+        f"> 本次自动修复 **{len(link_fixes)}** 个不同引用目标。"
+        "只使用两类高置信度依据：frontmatter 别名唯一匹配、`《书名》-作者` 归一后标题唯一匹配。"
+        "模糊候选（如「心流」「长期主义」有多个近似条目）不会被自动连接。\n\n"
+        "| 原引用目标 | 连接至 | 依据 |\n|---|---|---|\n" + fixed_lines + "\n"
+    )
+    (PAGES_DIR / "uwise-link-fixes.md").write_text(fixes_md, encoding="utf8")
 
     INDEX_PATH.write_text(
         json.dumps(

@@ -36,7 +36,7 @@ description: "\"格物致知\"出自《大学》，是儒家修身八条目（�
 
 ## 🔗 关联知识
 
-- <span class="uw-unresolved" data-target="《大学》-曾子" title="未解析的双链目标：《大学》-曾子">《大学》-曾子</span>
+- [《大学》-曾子](../md-89ecab0e/)
 - <span class="uw-unresolved" data-target="《知行合一：费勇讲王阳明心学》-费勇" title="未解析的双链目标：《知行合一：费勇讲王阳明心学》-费勇">《知行合一：费勇讲王阳明心学》-费勇</span>
 - <span class="uw-unresolved" data-target="《中国哲学简史》-冯友兰" title="未解析的双链目标：《中国哲学简史》-冯友兰">《中国哲学简史》-冯友兰</span>
 - [知行合一](../md-a870daa5/)
@@ -73,7 +73,7 @@ description: "\"格物致知\"出自《大学》，是儒家修身八条目（�
 - 来源：个人知识库（每周同步，未逐条事实核验）
 - 来源标识：`e-4aab29e9de84`（稳定 ID，不暴露私库路径）
 - 状态：active · 分类：06-Cognitive-Psychology
-- 未解析双链：6 条（已保留目标标记）
+- 未解析双链：5 条（已保留目标标记）
 - 本页由每周同步自动生成；内容来自个人笔记，未经逐条事实核验。
 
 </details>

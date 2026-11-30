@@ -14,8 +14,8 @@ description: 基于生成索引的确定性质量信号 · 不代表事实核验
 | 状态 | [('active', 1485), ('unreviewed', 226), ('draft', 172), ('published', 8)] |
 | 质量标记 | [('synced', 1716), ('draft', 172), ('stub', 3)] |
 | 分类（前 8） | [('06-Cognitive-Psychology', 1112), ('concepts', 207), ('01-Finance-Investment', 145), ('07-Biology-Health', 122), ('02-AI-Architecture', 94), ('03-History-Society', 43), ('04-Business-Management', 42), ('05-Philosophy-Ethics', 36)] |
-| 未解析双链 | 3715 个引用，涉及 1421 篇 |
-| 可进入精选池 | 335 篇（状态 active/published、质量 synced、无断链） |
+| 未解析双链 | 3586 个引用，涉及 1398 篇 |
+| 可进入精选池 | 355 篇（状态 active/published、质量 synced、无断链） |
 
 ## 精选知识（确定性筛选，前 40）
 
@@ -54,11 +54,11 @@ description: 基于生成索引的确定性质量信号 · 不代表事实核验
 - [万事万物皆有代价](/uWise/vault-encyclopedia/md-357588bc/) · 06-Cognitive-Psychology
 - [万历怠政](/uWise/vault-encyclopedia/md-99878392/) · 06-Cognitive-Psychology
 - [三分化与五分化](/uWise/vault-encyclopedia/md-e19e7fce/) · 06-Cognitive-Psychology
+- [三宝——慈俭不争](/uWise/vault-encyclopedia/md-22f84088/) · 05-Philosophy-Ethics
 - [三表联动分析法](/uWise/vault-encyclopedia/md-7eeabdf0/) · 01-Finance-Investment
 - [个人说明书](/uWise/vault-encyclopedia/md-3bbcb4a2/) · 06-Cognitive-Psychology
 - [个人说明书模板](/uWise/vault-encyclopedia/md-3fe1db37/) · 06-Cognitive-Psychology
 - [个人输出发布系统](/uWise/vault-encyclopedia/md-47ba9881/) · 06-Cognitive-Psychology
-- [个性化推荐](/uWise/vault-encyclopedia/md-145bfd5c/) · 06-Cognitive-Psychology
 
 ## 说明
 
