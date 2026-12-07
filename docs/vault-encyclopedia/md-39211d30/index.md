@@ -100,7 +100,7 @@ description: "- <span class=\"uw-unresolved\" data-target=\"MECE原则\" title=\
 
 ---
 
-*最后更新：2026-06-17 · 实际词条 2,494 篇*
+*最后更新：2026-12-01 · 实际词条 1,872 篇（按 uWise_stats.py）*
 
 ---
 **相关笔记**：间隔复习 九宫格 - 看板

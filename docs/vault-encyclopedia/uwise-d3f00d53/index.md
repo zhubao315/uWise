@@ -6,7 +6,7 @@ description: "知识词条质量保障机制 | 目标：≥2000 词条 · 保真
 # uWise 保真度审计指南
 
 > 知识词条质量保障机制 | 目标：≥2000 词条 · 保真度 ≥70%
-> 当前状态：未审计 · 总量 1,879 篇 · **2026-09-23 新增第4维：非镜像（O-105/O-107）**
+> 当前状态：已审计（2026-12-01）· 总量 1,872 篇 · **2026-09-23 新增第4维：非镜像（O-105/O-107）**
 
 ---
 
@@ -34,7 +34,7 @@ description: "知识词条质量保障机制 | 目标：≥2000 词条 · 保真
 
 ### 分层随机抽样（Stratified Random Sample）
 
-**总体**：1,879 篇词条（`[PRIVATE_VAULT_PATH]`）
+**总体**：1,872 篇词条（`[PRIVATE_VAULT_PATH]`）
 
 **目标样本**：200 篇（覆盖率 10.6%）
 
@@ -44,24 +44,24 @@ description: "知识词条质量保障机制 | 目标：≥2000 词条 · 保真
 
 | 分类 | 总量 | 占比 | 样本数 |
 |------|------|------|--------|
-| 06-Cognitive-Psychology | ~1,386 | 73.8% | 148 |
-| 03-AI-Architecture | ~122 | 6.5% | 13 |
-| 05-Biology-Health | ~111 | 5.9% | 12 |
-| 01-Finance-Investment | ~94 | 5.0% | 10 |
-| 07-Philosophy-Ethics | ~41 | 2.2% | 4 |
-| 08-History-Social | ~34 | 1.8% | 4 |
-| 04-Business-Management | ~34 | 1.8% | 4 |
-| 99-General | ~36 | 1.9% | 4 |
-| 09-Art-Culture | ~19 | 1.0% | 2 |
-| **合计** | **1,879** | **100%** | **200** |
+| 06-Cognitive-Psychology | 1,163 | 62.2% | 124 |
+| 01-Finance-Investment | 163 | 8.7% | 17 |
+| 07-Biology-Health | 148 | 7.9% | 16 |
+| 02-AI-Architecture | 143 | 7.7% | 15 |
+| 00-General | 74 | 4.0% | 8 |
+| 04-Business-Management | 62 | 3.3% | 7 |
+| 05-Philosophy-Ethics | 44 | 2.4% | 5 |
+| 03-History-Society | 44 | 2.4% | 5 |
+| 08-Arts-Culture | 28 | 1.5% | 3 |
+| **合计** | **1,872** | **100%** | **200** |
 
 #### 按 status 分布（辅助层）
 
 | 状态 | 预期占比 | 说明 |
 |------|----------|------|
-| draft | ~85% | 主体 |
-| published | ~10% | 已发布 |
-| archived | ~5% | 归档 |
+| published | 1,452 (77.5%) | 已确立 |
+| draft | 417 (22.3%) | 草稿 |
+| archived | 3 (0.2%) | 归档存根 |
 
 ### 抽样流程
 
@@ -136,12 +136,18 @@ import random, os
 | **不合格** | 0-49 | 🔴 | 优先修复 |
 
 **KPI 目标**：
-- 总词条 ≥2,000（当前 1,879，差 121 篇）
-- 保真度 ≥70%（当前未知）
+- 总词条 ≥2,000（当前 1,872，差 128 篇）
+- 保真度 ≥70%（2026-12-01 实测：FM 100% / 链接≥2 70.3% / 模板填充 0% · 自动整理 93.4% 待重写）
 
 ---
 
 ## 5. 修复工作流
+
+> **实现状态**：本节的 `uWise_fidelity_*.py` 命令为**目标接口（规划中，尚未创建）**。
+> 当前可用等价工具（本项目 `scripts/`）：
+> `uWise_stats.py`（识别缺口）· `uWise_normalize.py`（schema 修复）· `uWise_skeleton_clean.py`（骨架残留）·
+> `uWise_recover_content.py`（噪声块 + 定义回填）· `uWise_refine_queue.py`（待补全队列）· `uWise_rebuild_index.py`（验证）。
+> `09-REFERENCE/93-脚本/` 另有 `uWise_fill_audit.py` · `strip_uwise_boilerplate.py` · `dedupe_uwise_lines.py` · `fix_uwise_source.py`。
 
 ### 低保真词条修复流程
 
@@ -211,9 +217,9 @@ python3 09-REFERENCE/93-脚本/uWise_fidelity_audit.py --sample 200
 
 | 脚本 | 功能 | 状态 |
 |------|------|------|
-| `uWise_fidelity_audit.py` | 保真度三维评分 | 待创建 |
-| `uWise_fidelity_fix.py` | 批量修复 | 待创建 |
-| `uWise_fidelity_report.py` | 生成报告 | 待创建 |
+| `uWise_stats.py` | 全量实测统计（替代方案）| ✅ 已实现 |
+| `uWise_normalize.py` | FM 规范化批量修复 | ✅ 已实现 |
+| `uWise_rebuild_index.py` | 索引 + 断链清单生成 | ✅ 已实现 |
 
 ### 集成方式
 

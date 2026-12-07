@@ -81,7 +81,7 @@ description: "系统1与系统2是丹尼尔·卡尼曼在《思考，快与慢�
 
 - 来源：个人知识库（每周同步，未逐条事实核验）
 - 来源标识：`e-5e8cf26fb855`（稳定 ID，不暴露私库路径）
-- 状态：active · 分类：06-Cognitive-Psychology
+- 状态：published · 分类：06-Cognitive-Psychology
 - 未解析双链：2 条（已保留目标标记）
 - 本页由每周同步自动生成；内容来自个人笔记，未经逐条事实核验。
 

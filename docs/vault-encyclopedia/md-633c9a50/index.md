@@ -80,7 +80,7 @@ description: "情绪大脑，通常指以边缘系统（limbic system）为核�
 
 - 来源：个人知识库（每周同步，未逐条事实核验）
 - 来源标识：`e-633c9a506ed1`（稳定 ID，不暴露私库路径）
-- 状态：active · 分类：06-Cognitive-Psychology
+- 状态：published · 分类：06-Cognitive-Psychology
 - 未解析双链：2 条（已保留目标标记）
 - 本页由每周同步自动生成；内容来自个人笔记，未经逐条事实核验。
 

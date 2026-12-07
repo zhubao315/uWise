@@ -52,7 +52,8 @@ created: YYYY-MM-DD
 updated: YYYY-MM-DD
 status: draft/published/archived
 difficulty: basic/intermediate/advanced
-source: [来源类型]
+source_type: concept|model|framework|principle|insight|reading|book|method
+source: [来源路径]
 related: [相关词条1, 相关词条2]
 ---
 
@@ -112,6 +113,7 @@ related: [相关词条1, 相关词条2]
 | `tags` | array | 标签列表 | `[投资, 策略, 长期]` |
 | `created` | date | 创建日期 | `2026-05-08` |
 | `status` | enum | 状态 | `draft/published/archived` |
+| `source_type` | enum | 来源类型 | `concept/model/framework/principle/insight/reading/book/method` |
 
 #### 可选字段
 

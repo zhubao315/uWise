@@ -1,17 +1,12 @@
 ---
 title: "∑ uWise-读书笔记"
-description: "uWise「读书笔记」类词条索引——由书籍提炼的知识晶体词条。"
+description: "本索引已并入 ∑ uWise-参考(../uwise-md-eb467319/)（sourcetype = reading/book，共 101 篇）。"
 ---
 
 # ∑ uWise-读书笔记
 
-> uWise「读书笔记」类词条索引——由书籍提炼的知识晶体词条。
-
-## 词条
-- 待补充（新词条入库时登记于此）
-
-## 关联索引
-- [∑ uWise-参考](../uwise-eb467319/) · [∑ uWise-其他](../uwise-270f351c/)
+> 本索引已并入 [∑ uWise-参考](../uwise-md-eb467319/)（source_type = reading/book，共 101 篇）。
+> 请以 [∑ uWise全量词条索引](../uwise-md-08d1bcd4/) 为准。
 
 ---
 

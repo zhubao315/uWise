@@ -83,7 +83,7 @@ description: "文学地理学（Literary Geography）是研究文学与地理空
 
 - 来源：个人知识库（每周同步，未逐条事实核验）
 - 来源标识：`e-d74bee3fa9ad`（稳定 ID，不暴露私库路径）
-- 状态：active · 分类：08-Arts-Culture
+- 状态：published · 分类：08-Arts-Culture
 - 未解析双链：2 条（已保留目标标记）
 - 本页由每周同步自动生成；内容来自个人笔记，未经逐条事实核验。
 

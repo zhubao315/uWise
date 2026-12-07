@@ -21,10 +21,7 @@ description: "学how to take a smart notes之前，先学会how to ask a smart q
 ### 概念解释
 学how to take a smart notes之前，先学会how to ask a smart question。懂得如何提问题的人，大概率也懂得哪些东西是知识，哪些该记笔记，哪些不该记。
 
-
 ## 🔗 关联知识
-
-- [做笔记之前，先学会提问](../md-68d08c6d/)
 
 ## 📊 元数据
 
@@ -37,16 +34,21 @@ description: "学how to take a smart notes之前，先学会how to ask a smart q
 ---
 
 ## 调用示例
-
-场景 1：判断「做笔记之前，先学会提问」是否适用时，先复述其核心——学how to take a smart notes之前，先学会how to ask a smart question。——再对照当前事实逐项核对。
-场景 2：遇到与「做笔记之前，先学会提问」相似的模糊情形，以要点「- 学how to take a smart notes之前，先学会how to ask a smart question。」为检查清单，避免只凭印象下结论。
+**·自动整理·** 由本词条已有内容整理，**非独立工作案例**，使用前请核对事实。
+> **对照定义**：学how to take a smart notes之前，先学会how to ask a smart question。懂得如何提问题的人，大概率也懂得哪些东西是知识，哪些该记笔记，哪些不该记。
+> **逐项核对本词条要点**：
+> - 学how to take a smart notes之前，先学会how to ask a smart question。懂得如何提问题的人，大概率也懂得哪些东西是知识，哪些该记笔记，哪些不该记。
+> - how to take a smart notes的中文翻译书就是：卡片笔记写作法：如何实现从阅读到写作-申克·阿伦斯]]
+> - how to ask a smart question的中文翻译书就是：做笔记之前，先学会提问。
+> - 当然其实英文原文翻译名是：a guide to critical thinking
+> **再对照下方边界约束**，尤其「不适用」与「风险提示」，判断当前情形是否落在适用范围内。
 
 ## 边界约束
-
-- 适用范围：本词条属 06-Cognitive-Psychology 类 concept，用于理解与复盘「做笔记之前，先学会提问」相关判断。
-- 不适用：不替代该领域的专业判断；原始来源标注为「来源待考（uWise 词条，无 01-BRAIN 对应）」。
-- 前置条件：需先确认上文核心定义与关键要点，且信息来自可核实的一手材料。
-- 风险提示：状态为「已确立」；记忆转述可能偏差，关键决策请回查一手来源。
+**·自动整理·** 由本词条已有内容整理，不新增事实。
+- **适用范围**：见上文定义与关键要点所述的场景
+- **不适用**：不替代该领域专业判断；当前情形不满足上文定义/前提时不适用
+- **前置条件**：先确认上文定义与要点成立，所用信息来自可核实的一手材料
+- **风险提示**：本条为结构化整理，记忆转述可能偏差；原始来源标注为「来源待考（uWise 词条，无 01-BRAIN 对应）」；关键决策请回查一手来源
 
 ---
 
@@ -55,7 +57,7 @@ description: "学how to take a smart notes之前，先学会how to ask a smart q
 
 - 来源：个人知识库（每周同步，未逐条事实核验）
 - 来源标识：`e-68d08c6d19c9`（稳定 ID，不暴露私库路径）
-- 状态：active · 分类：06-Cognitive-Psychology
+- 状态：published · 分类：06-Cognitive-Psychology
 - 未解析双链：0 条（已保留目标标记）
 - 本页由每周同步自动生成；内容来自个人笔记，未经逐条事实核验。
 

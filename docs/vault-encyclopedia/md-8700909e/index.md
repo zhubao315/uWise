@@ -71,14 +71,6 @@ x:: <span class="uw-unresolved" data-target="5W2H" title="未解析的双链目�
 | 知识类型 | model |
 | 精修时间 | 2026-06-17 11:53 |
 
-## 相关
-
-- <span class="uw-unresolved" data-target="PDCA循环" title="未解析的双链目标：PDCA循环">PDCA循环</span>
-- [PTSD](../ptsd-md-a2e1522a/)
-- [uWise](../uwise-md-5c3e1a0e/)
-- [万事万物皆有代价](../md-357588bc/)
-- [万历怠政](../md-99878392/)
-
 ---
 
 <details>
@@ -86,8 +78,8 @@ x:: <span class="uw-unresolved" data-target="5W2H" title="未解析的双链目�
 
 - 来源：个人知识库（每周同步，未逐条事实核验）
 - 来源标识：`e-8700909ed400`（稳定 ID，不暴露私库路径）
-- 状态：active · 分类：06-Cognitive-Psychology
-- 未解析双链：6 条（已保留目标标记）
+- 状态：published · 分类：06-Cognitive-Psychology
+- 未解析双链：5 条（已保留目标标记）
 - 本页由每周同步自动生成；内容来自个人笔记，未经逐条事实核验。
 
 </details>

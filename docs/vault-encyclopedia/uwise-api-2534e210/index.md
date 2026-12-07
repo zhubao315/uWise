@@ -1,12 +1,8 @@
 ---
 title: "uWise 知识百科 API 文档"
-description: "updated: 2026-09-30"
+description: "REST API for the uWise Knowledge Encyclopedia"
 ---
 
-# uWise 知识百科 API 文档
-
-updated: 2026-09-30
----
 # uWise 知识百科 API 文档
 
 > REST API for the uWise Knowledge Encyclopedia
@@ -53,7 +49,7 @@ curl "http://localhost:8900/api/entries/安全边际"
 ```json
 {
   "status": "ok",
-  "entries": 2494
+  "entries": 1869
 }
 ```
 
@@ -65,8 +61,8 @@ curl "http://localhost:8900/api/entries/安全边际"
 
 ```json
 {
-  "total_entries": 2494,
-  "total_edges": 3750,
+  "total_entries": 1869,
+  "total_edges": 2356,
   "connected_nodes": 2330,
   "categories": {
     "06-Cognitive-Psychology": 1839,
@@ -279,6 +275,9 @@ GET /api/entries?source_type=model&page=2
 | `model` | 运作模型 |
 | `framework` | 分析框架 |
 | `principle` | 行动原则 |
+| `reading` | 阅读笔记 |
+| `book` | 书籍笔记 |
+| `method` | 操作方法 |
 | `insight` | 个人洞察 |
 
 ---

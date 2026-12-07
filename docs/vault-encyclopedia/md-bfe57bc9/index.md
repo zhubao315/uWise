@@ -35,7 +35,7 @@ description: "证实谬误（Confirmation Bias）指人倾向于寻找、解释�
 - [叙事谬误](../md-183fdc3a/)
 - <span class="uw-unresolved" data-target="黑天鹅" title="未解析的双链目标：黑天鹅">黑天鹅</span>
 - [第二层思维](../md-f4b6046a/)
-- [火鸡问题](../entry-c670762d/)
+- [火鸡问题](../md-04a77dcb/)
 
 ## 💡 个人理解
 
@@ -81,7 +81,7 @@ description: "证实谬误（Confirmation Bias）指人倾向于寻找、解释�
 
 - 来源：个人知识库（每周同步，未逐条事实核验）
 - 来源标识：`e-bfe57bc966f4`（稳定 ID，不暴露私库路径）
-- 状态：active · 分类：01-Finance-Investment
+- 状态：published · 分类：01-Finance-Investment
 - 未解析双链：1 条（已保留目标标记）
 - 本页由每周同步自动生成；内容来自个人笔记，未经逐条事实核验。
 

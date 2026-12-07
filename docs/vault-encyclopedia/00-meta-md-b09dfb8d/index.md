@@ -25,7 +25,6 @@ description: "Folders or Links? The 00-META Approach - YouTube(https://www.youtu
 ### 概念解释
 [Folders or Links? The 00-META Approach - YouTube](https://www.youtube.com/watch?v=p0zWJ-TLghw)
 - Atlas
-	- 主要起到帮助我们搜集、发展和导航自己的想法于不同的笔记中的作用。让我们能鸟瞰整个笔记库全局。
 	- Logs，放重要记录和统计，比如历史的笔记库数据，历史的发文章数量等。
 	- MOCs，主要存放 MOC 文件，是整个笔记库的索引笔记。既有手动整理归纳的，也有 dataview 自动统计聚合的。
 	- Scopes，主要存放笔记库的 Sources 文件夹中的用Dataview统计的数据，非常具体化。
@@ -82,16 +81,23 @@ description: "Folders or Links? The 00-META Approach - YouTube(https://www.youtu
 ---
 
 ## 调用示例
-
-场景 1：判断「00-META 笔记组织法」是否适用时，先复述其核心——[Folders or Links? The 00-META Approach - YouTube](https://www.——再对照当前事实逐项核对。
-场景 2：遇到与「00-META 笔记组织法」相似的模糊情形，以要点「- [Folders or Links? The 00-META Approach - YouTube](https://www.」为检查清单，避免只凭印象下结论。
+**·自动整理·** 由本词条已有内容整理，**非独立工作案例**，使用前请核对事实。
+> **对照定义**：--- title: "00-META 笔记组织法" created: 2022-06-22 updated: 2026-10-13 tags: - "维度/学习" - "类型/概念" - "项目/uWise" source: "01-BRAIN/11-概念/C4-商业与管理/ACCESS文件组织法.md" sourc…
+> **逐项核对本词条要点**：
+> - 00-META 基于传统 文件夹和标签式的PKM 的指导性原则 from lyt系统，但更引入了MOC来动态地链接散落或分布在各个文件夹中的笔记，这种动态聚合能力（常借用Notion实现），也远高于标签的简单聚合能力。因此结合文件夹和标签及MOC，最终达到结构性和灵活性的平衡。
+> - 使用这个方法不可缺少的能力之一，就是掌握Notion。
+> - 将Text expand作为MOC的一部分。参见：Obsidian 笔记重组与拆分的艺术 - 知乎
+> - 主要起到帮助我们搜集、发展和导航自己的想法于不同的笔记中的作用。让我们能鸟瞰整个笔记库全局。
+> **本词条列出的实际应用**：
+> - Atlas
+> **再对照下方边界约束**，尤其「不适用」与「风险提示」，判断当前情形是否落在适用范围内。
 
 ## 边界约束
-
-- 适用范围：本词条属 06-Cognitive-Psychology 类 concept，用于理解与复盘「00-META 笔记组织法」相关判断。
-- 不适用：不替代该领域的专业判断；原始来源标注为「01-BRAIN/11-概念/C4-商业与管理/ACCESS文件组织法.md」。
-- 前置条件：需先确认上文核心定义与关键要点，且信息来自可核实的一手材料。
-- 风险提示：状态为「draft」；记忆转述可能偏差，关键决策请回查一手来源。
+**·自动整理·** 由本词条已有内容整理，不新增事实。
+- **适用范围**：Atlas
+- **不适用**：不替代该领域专业判断；当前情形不满足上文定义/前提时不适用
+- **前置条件**：先确认上文定义与要点成立，所用信息来自可核实的一手材料
+- **风险提示**：本条为结构化整理，记忆转述可能偏差；原始来源标注为「01-BRAIN/11-概念/C4-商业与管理/ACCESS文件组织法.md」；关键决策请回查一手来源
 
 ---
 

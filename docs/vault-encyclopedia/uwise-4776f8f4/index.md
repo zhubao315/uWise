@@ -45,16 +45,16 @@ uWise 词条
 
 | 分类代码 | 中文名 | 英文名 | 当前条数 |
 |----------|--------|--------|----------|
-| 01-Finance-Investment | 金融投研 | Finance & Investment | 125 |
-| 02-AI-Architecture | AI架构 | AI Architecture | 163 |
-| 03-History-Society | 历史社科 | History & Society | 46 |
-| 04-Business-Management | 商业管理 | Business & Management | 45 |
-| 05-Philosophy-Ethics | 哲学伦理 | Philosophy & Ethics | 51 |
-| 06-Cognitive-Psychology | 认知心理 | Cognitive & Psychology | 1,839 |
+| 01-Finance-Investment | 金融投研 | Finance & Investment | 163 |
+| 02-AI-Architecture | AI架构 | AI Architecture | 143 |
+| 03-History-Society | 历史社科 | History & Society | 44 |
+| 04-Business-Management | 商业管理 | Business & Management | 62 |
+| 05-Philosophy-Ethics | 哲学伦理 | Philosophy & Ethics | 44 |
+| 06-Cognitive-Psychology | 认知心理 | Cognitive & Psychology | 1,163 |
 | 07-Biology-Health | 生物健康 | Biology & Health | 148 |
-| 08-Arts-Culture | 艺术文化 | Arts & Culture | 25 |
-| 00-General | 通用 | General | 35 |
-| **合计** | | | **2,494** |
+| 08-Arts-Culture | 艺术文化 | Arts & Culture | 28 |
+| 00-General | 通用 | General | 74 |
+| **合计** | | | **1,872** |
 
 ### 标签映射规则
 
@@ -129,12 +129,12 @@ status: "draft|published"
     ↓ (batch_generate.py)
 uWise 词条骨架
     ↓ (自动分类 + 标签映射)
-2,494 篇词条
+1,872 篇知识词条
 ```
 
 ### Phase 2: 质量精修 ✅
 ```
-词条骨架 (2,494)
+词条 (1,872)
     ↓ (enrich_phase2_v2.py)
 ├── 填充关键要点 (85%)
 ├── 填充概念解释 (80%)
@@ -161,7 +161,7 @@ uWise 词条骨架
 
 ---
 
-*最后更新：2026-06-17 · Phase 3 全部完成*
+*最后更新：2026-12-01 · Phase 4 内容质量修复中 · 分类条数已按 `uWise_stats.py` 校准*
 
 ---
 
