@@ -77,6 +77,11 @@ description: "安全边际（Margin of Safety）由本杰明·格雷厄姆在《
 | 知识类型 | principle |
 | 精修时间 | 2026-06-17 11:53 |
 
+## 提炼来源
+
+- <span class="uw-unresolved" data-target="B6-投资理财-投资最重要的事_MSH_v3" title="未解析的双链目标：B6-投资理财-投资最重要的事_MSH_v3">B6-投资理财-投资最重要的事_MSH_v3</span>
+- <span class="uw-unresolved" data-target="B6-投资理财-周期_MSH_v3" title="未解析的双链目标：B6-投资理财-周期_MSH_v3">B6-投资理财-周期_MSH_v3</span>
+
 ---
 
 <details>
@@ -85,7 +90,7 @@ description: "安全边际（Margin of Safety）由本杰明·格雷厄姆在《
 - 来源：个人知识库（每周同步，未逐条事实核验）
 - 来源标识：`e-21e4edc8260f`（稳定 ID，不暴露私库路径）
 - 状态：published · 分类：01-Finance-Investment
-- 未解析双链：2 条（已保留目标标记）
+- 未解析双链：4 条（已保留目标标记）
 - 本页由每周同步自动生成；内容来自个人笔记，未经逐条事实核验。
 
 </details>

@@ -14,7 +14,7 @@ description: 基于生成索引的确定性质量信号 · 不代表事实核验
 | 状态 | [('published', 1452), ('draft', 417), ('unreviewed', 21), ('active', 3), ('archived', 3)] |
 | 质量标记 | [('synced', 1476), ('draft', 417), ('stub', 3)] |
 | 分类（前 8） | [('06-Cognitive-Psychology', 1164), ('01-Finance-Investment', 163), ('07-Biology-Health', 148), ('02-AI-Architecture', 145), ('00-General', 74), ('04-Business-Management', 62), ('05-Philosophy-Ethics', 44), ('03-History-Society', 44)] |
-| 未解析双链 | 3290 个引用，涉及 1339 篇 |
+| 未解析双链 | 3297 个引用，涉及 1339 篇 |
 | 可进入精选池 | 400 篇（状态 active/published、质量 synced、无断链） |
 
 ## 精选知识（确定性筛选，前 40）
