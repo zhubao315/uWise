@@ -79,10 +79,14 @@ mkdocs gh-deploy
 
 ## 🔄 内容更新
 
-> 状态更新（2026-11-28）：原「每日自动抓取」工作流已停用——历史运行全部失败，且仓库未配置所需密钥；脚本也只包含打印逻辑，未真正写入文档。
+> 状态更新（2026-12-15）：原「每日自动抓取」工作流已停用（disabled_manually）——历史运行全部失败，且脚本未真正写入文档，不再恢复。
 
-当前更新方式：人工整理 → Pull Request → 质量门禁（black / flake8 / mypy / pytest / MkDocs strict）→ 部署到 GitHub Pages。
-内容以已核验的技能、书稿与笔记为依据，不自动生成未核验的资讯摘要。
+当前更新方式（双通道）：
+
+1. **人工整理与审核**：Pull Request → 质量门禁（black / flake8 / mypy / pytest / MkDocs strict）→ 部署到 GitHub Pages。
+2. **限定路径每周同步**：`Sync uWise Vault (Weekly)`（每周一 03:47 UTC）只读取私有 Vault 的 `02-BUILD/23-uWise` 目录（只读 PAT，最小权限），同步失败不会覆盖有效历史内容。
+
+内容以已核验的技能、书稿与笔记为依据，不自动生成未核验的资讯摘要；公开页面只包含允许公开的知识。
 
 ## 📊 领域驱动框架
 
