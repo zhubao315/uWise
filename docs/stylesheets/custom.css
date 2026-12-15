@@ -618,3 +618,14 @@ body {
 .md-typeset__scrollwrap {
   max-width: 100%;
 }
+
+/* 2026-12-15 全站回归复测：390px 视口下 .highlight 代码块（领域框架图）422px 撑宽 16px */
+.md-typeset .highlight,
+.md-typeset pre {
+  max-width: 100%;
+  min-width: 0;
+}
+.md-typeset pre > code {
+  display: block;
+  overflow-x: auto;
+}
