@@ -33,7 +33,7 @@
 
 - **Wiki系统**：[MkDocs](https://www.mkdocs.org/) + [Material主题](https://squidfunk.github.io/mkdocs-material/)
 - **部署平台**：[GitHub Pages](https://pages.github.com/)
-- **自动更新**：GitHub Actions（每日自动抓取更新知识）
+- **内容更新**：人工整理与核验 + PR 质量门禁 + 每周限定路径 Vault 同步（仅 `02-BUILD/23-uWise`）+ MkDocs strict 自动构建发布（原「每日自动抓取」已停用，见下文状态说明）
 - **内容格式**：Markdown
 
 ## 📂 项目结构
